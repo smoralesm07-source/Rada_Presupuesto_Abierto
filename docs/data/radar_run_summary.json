@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-10T19:34:48+00:00",
+  "generated_at": "2026-12-11T06:11:08+00:00",
   "schema": "RIGP-RUN-SUMMARY-v1",
   "guardrail": "Este resumen describe cobertura y comportamiento operativo del radar. No acredita irregularidad, fraude, corrupción, delito funcionario, lavado de activos ni responsabilidad de una entidad o persona.",
   "analysis_window": {
@@ -34,35 +34,35 @@
       2026
     ],
     "effective_year_count": 11,
-    "normalized_rows": 57609176
+    "normalized_rows": 58144243
   },
   "signals": {
-    "total": 564293,
+    "total": 567251,
     "counts": {
       "AMOUNT_OUTLIER": 19550,
-      "POTENTIAL_FRAGMENTATION": 173942,
-      "EXACT_DUPLICATE_CANDIDATE": 238610,
+      "POTENTIAL_FRAGMENTATION": 175082,
+      "EXACT_DUPLICATE_CANDIDATE": 240164,
       "YEAR_END_SPIKE": 1906,
-      "PROVIDER_CONCENTRATION": 1722,
+      "PROVIDER_CONCENTRATION": 1725,
       "PAYMENT_DELAY_OUTLIER": 118425,
-      "NEW_TO_SERIES_HIGH_SPEND": 46,
+      "NEW_TO_SERIES_HIGH_SPEND": 58,
       "NEWBORN_SUPPLIER": 371,
-      "CAPACITY_MISMATCH": 3620,
-      "ACTIVITY_MISMATCH": 6040,
+      "CAPACITY_MISMATCH": 3634,
+      "ACTIVITY_MISMATCH": 6275,
       "TERMINATION_AFTER_PAYMENT": 0,
       "DORMANT_REACTIVATION": 61
     },
     "shares": {
-      "AMOUNT_OUTLIER": 0.034645,
-      "POTENTIAL_FRAGMENTATION": 0.308248,
-      "EXACT_DUPLICATE_CANDIDATE": 0.422848,
-      "YEAR_END_SPIKE": 0.003378,
-      "PROVIDER_CONCENTRATION": 0.003052,
-      "PAYMENT_DELAY_OUTLIER": 0.209864,
-      "NEW_TO_SERIES_HIGH_SPEND": 8.2e-05,
-      "NEWBORN_SUPPLIER": 0.000657,
-      "CAPACITY_MISMATCH": 0.006415,
-      "ACTIVITY_MISMATCH": 0.010704,
+      "AMOUNT_OUTLIER": 0.034464,
+      "POTENTIAL_FRAGMENTATION": 0.30865,
+      "EXACT_DUPLICATE_CANDIDATE": 0.423382,
+      "YEAR_END_SPIKE": 0.00336,
+      "PROVIDER_CONCENTRATION": 0.003041,
+      "PAYMENT_DELAY_OUTLIER": 0.20877,
+      "NEW_TO_SERIES_HIGH_SPEND": 0.000102,
+      "NEWBORN_SUPPLIER": 0.000654,
+      "CAPACITY_MISMATCH": 0.006406,
+      "ACTIVITY_MISMATCH": 0.011062,
       "TERMINATION_AFTER_PAYMENT": 0.0,
       "DORMANT_REACTIVATION": 0.000108
     },
@@ -83,25 +83,25 @@
     "active_types": 11,
     "types_needing_review": 1,
     "dominant_signal": "EXACT_DUPLICATE_CANDIDATE",
-    "dominant_share": 0.422848
+    "dominant_share": 0.423382
   },
   "findings": {
-    "relations_available": 190809,
+    "relations_available": 191577,
     "relations_published": 600,
-    "publication_ratio": 0.003145,
+    "publication_ratio": 0.003132,
     "attention_levels": {
-      "ATENCION_INMEDIATA": 43,
+      "ATENCION_INMEDIATA": 42,
       "REVISION_PRIORITARIA": 84,
-      "SEGUIMIENTO": 184
+      "SEGUIMIENTO": 186
     },
     "published_by_signal": {
       "POTENTIAL_FRAGMENTATION": 269,
-      "PAYMENT_DELAY_OUTLIER": 416,
-      "EXACT_DUPLICATE_CANDIDATE": 279,
+      "PAYMENT_DELAY_OUTLIER": 417,
+      "EXACT_DUPLICATE_CANDIDATE": 280,
       "PROVIDER_CONCENTRATION": 79,
-      "AMOUNT_OUTLIER": 176,
       "CAPACITY_MISMATCH": 79,
-      "ACTIVITY_MISMATCH": 13,
+      "AMOUNT_OUTLIER": 174,
+      "ACTIVITY_MISMATCH": 15,
       "NEW_TO_SERIES_HIGH_SPEND": 20,
       "NEWBORN_SUPPLIER": 1,
       "DORMANT_REACTIVATION": 1
@@ -111,26 +111,26 @@
   "context": {
     "peer_context_relations": 600,
     "peer_context_coverage": 1.0,
-    "primary_pattern_relations": 477,
-    "primary_pattern_coverage": 0.795,
+    "primary_pattern_relations": 479,
+    "primary_pattern_coverage": 0.798333,
     "primary_pattern_distribution": {}
   },
   "procurement": {
     "findings_requested": 600,
-    "findings_with_purchase_order": 464,
-    "purchase_order_coverage": 0.773333,
+    "findings_with_purchase_order": 465,
+    "purchase_order_coverage": 0.775,
     "schema": "RIGP-PROCUREMENT-CONTEXT-v2"
   },
   "sii": {
-    "providers_requested": 293,
-    "providers_with_context": 93,
-    "context_coverage": 0.317406,
+    "providers_requested": 294,
+    "providers_with_context": 94,
+    "context_coverage": 0.319728,
     "coverage_state": "MEDIDO",
     "coverage_note": null,
     "reported_coverage": {
-      "providers_published": 293,
-      "providers_with_valid_rut": 290,
-      "providers_matched_in_sii": 93,
+      "providers_published": 294,
+      "providers_with_valid_rut": 291,
+      "providers_matched_in_sii": 94,
       "providers_without_valid_rut": 3
     },
     "schema": "RIGP-CASE-ENTITY-CONTEXT-v1"
